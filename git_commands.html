@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Git Commands</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Verdana, sans-serif;
+        }
+
+        header {
+            background-color: #3a98e8;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            padding: 20px 40px;
+        }
+
+        .block {
+            width: 30%;
+            margin-bottom: 40px;
+        }
+
+        .block h2 {
+            margin-bottom: 15px;
+            font-size: 18px;
+            padding-bottom: 5px;
+        }
+
+        .blue   h2 { color: #1f72ca; }
+        .green  h2 { color: #37a259; }
+        .orange h2 { color: #de8a1b; }
+        .red    h2 { color: #cf4d3f; }
+
+        pre {
+            background: #f4f4f4;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+            font-size: 13px;
+        }
+
+        footer {
+            background-color: #2c2c2c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Мій особистий блог</h1>
+    <p>Владислав Бублік</p>
+</header>
+
+<div class="container">
+
+    <div class="block blue">
+        <h2>Create a Repository</h2>
+        <pre>
+$ git init [project name]
+$ git clone my_url
+        </pre>
+    </div>
+
+    <!-- OBSERVE -->
+    <div class="block green">
+        <h2>Observe your Repository</h2>
+        <pre>
+$ git status
+$ git diff
+$ git diff --cached
+$ git diff HEAD
+$ git diff commit1 commit2
+$ git blame [file]
+$ git show [commit]:[file]
+$ git log
+$ git log -p [file]
+        </pre>
+    </div>
+
+    <div class="block orange">
+        <h2>Working with Branches</h2>
+        <pre>
+$ git branch
+$ git branch -av
+$ git checkout my_branch
+$ git branch new_branch
+$ git branch -d my_branch
+$ git checkout branch_b
+$ git merge branch_a
+$ git tag my_tag
+        </pre>
+    </div>
+
+    <div class="block green">
+        <h2>Make a Change</h2>
+        <pre>
+$ git add [file]
+$ git add .
+$ git commit -m "message"
+$ git commit -am "message"
+$ git reset [file]
+$ git reset --hard
+        </pre>
+    </div>
+
+    <div class="block red">
+        <h2>Synchronize</h2>
+        <pre>
+$ git fetch
+$ git pull
+$ git pull --rebase
+$ git push
+        </pre>
+    </div>
+
+    <div class="block blue">
+        <h2>Finally!</h2>
+        <pre>
+$ git command --help
+Visit: https://training.github.com/
+        </pre>
+    </div>
+
+</div>
+
+<footer>
+    © Всі права захищені. <br>
+    Розробник: курсант 281 групи Бублик В.О.
+</footer>
+
+</body>
+</html>
